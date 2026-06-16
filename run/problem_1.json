@@ -1,0 +1,10 @@
+
+{
+
+"B0": ["dirichlet", 0],
+"B1": ["dirichlet", 0],
+"B2": ["dirichlet", 0],
+"B3": ["dirichlet", 1]
+
+}
+

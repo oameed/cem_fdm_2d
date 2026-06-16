@@ -1,0 +1,10 @@
+
+{
+
+"B0": ["neumann"  ,  1],
+"B1": ["neumann"  , -1],
+"B2": ["dirichlet",  0],
+"B3": ["dirichlet",  0]
+
+}
+
